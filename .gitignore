@@ -1,0 +1,11 @@
+# Personal files — not committed
+.personal/
+
+# Local Claude Code settings — machine-specific
+.claude/settings.local.json
+
+# CodeMie (EPAM wrapper) — local tool, not part of the repo
+.codemie
+
+# Personal learning progress — not part of the shared repo
+Learning/
